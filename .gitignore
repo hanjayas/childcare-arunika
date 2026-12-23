@@ -1,0 +1,9 @@
+# Kunci penandatanganan dan rahasia: JANGAN pernah di-commit
+*.keystore
+KEYSTORE.txt
+
+# Hasil build
+build/
+*.apk
+app/src/main/assets/index.html
+icon-512.png
